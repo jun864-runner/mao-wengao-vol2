@@ -1,0 +1,72 @@
+{
+  "mark": "收",
+  "kicker": "作战手册 · 毛选方法线 04",
+  "title": "建国以来毛泽东文稿 第2册 · 作战手册",
+  "subtitle": "毛泽东 · 不四面出击 / 收窄战场 / 有步骤推进",
+  "description": "《建国以来毛泽东文稿》第2册实战拆书：给一人多岗英语老师与二娃妈妈的不四面出击手册。同一周只打一条线，复杂事先对齐再答复。",
+  "color": "#5f7a5a",
+  "stats": [
+    "5 张作战页",
+    "不四面出击 / 单线 / 定时回复",
+    "Markdown + HTML + Mermaid",
+    "原句与改写分开标"
+  ],
+  "hero": {
+    "eyebrow": "稳局 · 收窄战场",
+    "title": "不要四面出击，同一周只打一条线",
+    "lead": "《建国以来毛泽东文稿》第2册实战拆书——给一人多岗英语老师与二娃妈妈的稳局手册。收窄冲突面，分步骤推进，复杂事定时对齐。",
+    "primary": {
+      "label": "先看一页作战手册",
+      "href": "#/page/content/00-manual.md"
+    },
+    "secondary": {
+      "label": "复制不四面出击卡",
+      "href": "#/page/content/02-action-cards.md"
+    },
+    "cardTag": "不四面出击",
+    "cardTitle": "收窄 + 单线 + 延迟对齐",
+    "cardDesc": "问题再多也先选一个主问题；其余写进本周不做，复杂请求核对后定时回复。",
+    "points": [
+      "1个主问题",
+      "3个不做",
+      "定时回复"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "先读这张 · 800–1200 字",
+      "title": "一页作战手册（1–7 全）",
+      "desc": "定位、不四面出击、有步骤推进与避坑。",
+      "href": "content/00-manual.md"
+    },
+    {
+      "kicker": "看图速记 · 4 张图",
+      "title": "不四面出击",
+      "desc": "收窄战场、有步骤推进、复杂请求延迟对齐。",
+      "href": "content/01-diagrams.md"
+    },
+    {
+      "kicker": "直接抄 · 复制即用",
+      "title": "不四面出击卡",
+      "desc": "1个主要问题、3个不做、统一口径、定时回复。",
+      "href": "content/02-action-cards.md"
+    },
+    {
+      "kicker": "三条战线 · 实战剧本",
+      "title": "内线/课堂/经营剧本",
+      "desc": "只改一条、先稳动作、单线回复。",
+      "href": "content/03-combo.md"
+    },
+    {
+      "kicker": "安心核对 · 不虚构",
+      "title": "来源与原文核对",
+      "desc": "文稿第2册版本信息、关键原句与改写边界。",
+      "href": "content/04-source.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[\"多线压力\"] --> B[\"收窄到1个主问题\"]\n  B --> C[\"有步骤推进\"]\n  C --> D[\"复杂事定时对齐\"]\n  D --> E[\"稳住再扩\"]",
+  "homeNote": "<strong>使用顺序：</strong>先抄 <a href=\"#/page/content/02-action-cards.md\">不四面出击卡</a>，把本周计划砍成1个主问题+3个不做；群里多问题先单线回复。",
+  "sidebarFoot": "不四面出击 · 文稿02<br>原书仅本地保留，不入库",
+  "footer": "拆书作战手册 · 《建国以来毛泽东文稿 第2册》 · 仅供个人实战参考 · <a href=\"#/all\">全部页面</a>",
+  "defaultPage": ""
+}
